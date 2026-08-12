@@ -1,0 +1,27 @@
+name: abscreen
+sequence:
+  min_length: 5
+  max_length: 5000
+
+physics:
+  pH: 7.4
+  smooth_windows: [5, 7, 11]
+  gatekeeping_radius: 5
+  gatekeeping_decay: 200.0
+  low_complexity_k: 3
+  hotspot_percentile: 85
+
+model:
+  # artifacts selected by CLI/API -mode (esol|ab); leave null
+  artifacts_dir: null
+
+confidence:
+  min_length: 20
+  noncanonical_penalty: 0.35
+  extreme_hydrophobicity: 2.5
+  extreme_low_complexity: 0.15
+
+output:
+  write_profiles: true
+  write_report: true
+  write_feature_table: true
