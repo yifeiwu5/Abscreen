@@ -83,9 +83,11 @@ See [docs/CITATIONS.md](docs/CITATIONS.md).
 
 Deploy two independent weight sets: use `esol` for general sequences and `ab` for antibody / scFv / VHH screening.
 
-## Author
+## Notice
 
-NitroMint ([2210240103@csu.edu.cn](mailto:2210240103@csu.edu.cn))
+This method has not undergo more rigorous testing thus is not recommonded to direct use
+
+2210240103@csu.edu.cn
 
 ## License
 
